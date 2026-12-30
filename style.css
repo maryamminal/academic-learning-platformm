@@ -1,0 +1,9 @@
+:root{--ink:#14324a;--accent:#0f6e63}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:url(https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1400&q=60) center/cover fixed}
+h1,h2,h3{font-family:Literata,Georgia,serif}
+.navbar,.sheet,footer{background:rgba(255,255,255,.95)}
+.sheet{padding:2rem;margin:1.5rem auto;border-radius:6px}
+.hero{min-height:420px;display:flex;align-items:center;padding:2rem;color:#fff;background:linear-gradient(90deg,#0b2236dd,#0b223655),var(--bg) center/cover;border-radius:6px}
+.banner{min-height:220px}
+.btn-primary{background:var(--accent);border-color:var(--accent)}
+.card{height:100%}.card img{height:170px;object-fit:cover}
